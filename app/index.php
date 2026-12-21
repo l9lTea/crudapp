@@ -1,3 +1,4 @@
+<?php http_response_code(500); exit("error"); ?>
 <?php include 'foo.php'; ?>
 <!doctype html>
 <html lang="en">
