@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous"/>
     <title>Volga Outdoor</title>
   </head>
-  <body class="p-4"><h2 class="text-success">Volga Outdoor</h2>
+  <body class="p-4"><h2 class="text-success">Volga Outdoor - Jenkins</h2>
   <p><a href="tovari.php">Список товаров</a></p>
   <p><a href="cart.php">Корзина</a></p>
   <p><a href="checkout.php">Checkout</a></p>
